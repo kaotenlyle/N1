@@ -1,0 +1,22 @@
+{
+  "name": "n1-tasks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test",
+    "start": "node server/start.js",
+    "test:production": "npm run build && node --test checks/production.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.540.0",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4",
+    "tailwindcss": "^4",
+    "vite": "^7"
+  }
+}

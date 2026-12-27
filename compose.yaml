@@ -1,0 +1,13 @@
+name: ruang-n1
+services:
+  ruang:
+    build: .
+    restart: unless-stopped
+    ports:
+      - '127.0.0.1:3000:3000'
+    volumes:
+      - ruang-data:/data
+    environment:
+      RUANG_SUPPORT_URL: ${RUANG_SUPPORT_URL:-}
+volumes:
+  ruang-data:

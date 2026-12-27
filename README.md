@@ -1,4 +1,10 @@
 # N1
+
+**Ruang** adalah aplikasi pengelola tugas pribadi dalam proyek N1.
+Lihat [panduan menjalankan aplikasi](PANDUAN.md) dan [rancangan pengembangan](RENCANA_PENGEMBANGAN.md).
+
+## Catatan eksperimen
+
 experimen repo
 ‎Peta Ekosistem Digital & Monetisasi
 ‎ 

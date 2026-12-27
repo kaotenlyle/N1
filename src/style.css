@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+body { background: #f6f8fc; color: #182945; font-family: 'Segoe UI', system-ui, sans-serif; }
+button, input[type=checkbox] { cursor: pointer; }
+button { transition: background-color .15s, color .15s; }
+:focus-visible { outline: 3px solid #5279ed; outline-offset: 3px; }
+
+:root { color-scheme: light; --sky: #e2efff; }
+:root[data-theme=dark] { color-scheme: dark; }
+:root[data-theme=system] { color-scheme: light dark; }
+:root {
+  --sky: light-dark(#e2efff, #1c3157);
+  --color-white: light-dark(#fff, #152137);
+  --color-slate-50: light-dark(#f6f8fc, #101b2e);
+  --color-slate-100: light-dark(#edf2f8, #233450);
+  --color-slate-200: light-dark(#dce4ef, #374b68);
+  --color-slate-300: light-dark(#94a3b8, #8399b7);
+  --color-slate-400: light-dark(#64748b, #a2b3cd);
+  --color-slate-500: light-dark(#53647e, #afc0d9);
+  --color-slate-600: light-dark(#475569, #c0cfe6);
+  --color-slate-800: light-dark(#182945, #eff5ff);
+  --color-blue-700: light-dark(#194ec7, #95c2ff);
+  --color-red-50: light-dark(#fff1f2, #482539);
+  --color-red-700: light-dark(#b91c1c, #ffabb4);
+  --color-amber-50: light-dark(#fff8e6, #45341e);
+  --color-amber-800: light-dark(#92400e, #ffd581);
+  --color-teal-50: light-dark(#effdfa, #123e40);
+  --color-teal-700: light-dark(#0f766e, #7de4d7);
+}
+body { background: light-dark(#f6f8fc, #0b1424); color: var(--color-slate-800); }
+select { cursor: pointer; background-color: var(--color-white); }
+::placeholder { color: var(--color-slate-500); }
+:focus-visible { outline-color: light-dark(#2659ce, #92bbff); }
+@media (max-width: 639px) {
+  input:not([type=checkbox]), select[name] { font-size: 16px; }
+  button { min-height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
